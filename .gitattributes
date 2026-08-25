@@ -1,3 +1,2 @@
-*.lg linguist-language=Logo
+*.lg linguist-detectable=true linguist-language=Logo
 README.md linguist-documentation
-
