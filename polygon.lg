@@ -1,0 +1,11 @@
+; Draw a regular polygon recursively.
+TO draw_poly :sides :length :remaining
+  IF :remaining = 0 [STOP]
+  FORWARD :length
+  RIGHT 360 / :sides
+  draw_poly :sides :length :remaining - 1
+END
+
+TO polygon :sides :length
+  draw_poly :sides :length :sides
+END
